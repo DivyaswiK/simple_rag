@@ -1,0 +1,1 @@
+A lightweight Retrieval-Augmented Generation (RAG) application that allows users to ask questions about a PDF document. The project extracts text from a PDF, converts it into embeddings, stores them in a FAISS vector database, retrieves the most relevant chunks using semantic search, and generates answers using a local LLM through Ollama.
